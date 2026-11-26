@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+outputs/
+checkpoints/
+third_party/
+data/*_manifest.csv
+.DS_Store

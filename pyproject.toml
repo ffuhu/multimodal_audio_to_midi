@@ -1,0 +1,25 @@
+# One environment for all five models. torch < 2.6 is needed to load their older checkpoints unchanged.
+[project]
+name = "amt-baselines"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "torch==2.5.1",
+    "torchaudio==2.5.1",
+    "numpy==1.26.4",
+    "transkun==2.0.1",
+    "piano-transcription-inference",
+    "setuptools<81",
+    "lightning>=2.2.1",
+    "transformers==4.45.1",
+    "deprecated",
+    "einops",
+    "mido",
+    "mir-eval",
+    "pandas",
+    "pretty-midi",
+    "pyyaml",
+    "resampy",
+    "soundfile",
+    "wandb>=0.31.0",
+]
